@@ -1565,3 +1565,47 @@ button, input, textarea {
         font-size: 1rem;
     }
 }
+
+/* PROJECT SHOWCASE SIDE-BY-SIDE LAYOUT */
+
+.project-showcase-layout {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    margin-top: 2rem;
+}
+
+.project-showcase-layout .project-image-card {
+    flex: 1.2;
+    min-width: 0;
+}
+
+.project-showcase-description {
+    flex: 0.8;
+    display: flex;
+    align-items: center;
+}
+
+.project-showcase-description .project-section-note {
+    margin: 0;
+    max-width: 450px;
+    line-height: 1.8;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media screen and (max-width: 768px) {
+    .project-showcase-layout {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 2rem;
+    }
+
+    .project-showcase-layout .project-image-card {
+        width: 100%;
+    }
+
+    .project-showcase-description {
+        width: 100%;
+    }
+}
+
