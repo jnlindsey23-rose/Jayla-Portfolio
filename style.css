@@ -1634,60 +1634,67 @@ button, input, textarea {
     border: 0;
 }
 
+
 /* ADDITIONAL RESOURCES */
 
 #additional-resources {
     padding: 5rem 0;
-    background: #f4f2ed;
-    color: #242943;
 }
 
 #additional-resources .major {
     margin-bottom: 2rem;
 }
 
-#additional-resources .major p {
-    max-width: 650px;
-}
-
 .resource-links {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 1.5rem;
 }
 
 .resource-link {
-    display: block;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 220px;
     padding: 2rem;
-    border: 1px solid rgba(36, 41, 67, 0.2);
-    color: #242943;
+    border-radius: 6px;
+    color: #ffffff;
     text-decoration: none;
-    transition: all 0.3s ease;
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.resource-link:nth-child(1) {
+    background-color: #2a2f4a;
+}
+
+.resource-link:nth-child(2) {
+    background-color: #536dce;
 }
 
 .resource-link > span {
     font-size: 0.7rem;
     letter-spacing: 0.15em;
-    color: #666b83;
+    color: rgba(255, 255, 255, 0.75);
 }
 
 .resource-link h3 {
-    margin: 1rem 0;
-    color: #242943;
+    margin: 1.5rem 0 0.75rem;
+    color: #ffffff;
 }
 
 .resource-link h3 span {
-    color: #536dce;
+    margin-left: 0.5rem;
+    color: #9bf1ff;
 }
 
 .resource-link p {
     margin-bottom: 0;
-    color: #55596b;
+    color: rgba(255, 255, 255, 0.85);
 }
 
 .resource-link:hover {
-    border-color: #536dce;
-    transform: translateY(-4px);
+    transform: translateY(-5px);
+    filter: brightness(1.12);
 }
 
 @media screen and (max-width: 736px) {
@@ -1695,5 +1702,3 @@ button, input, textarea {
         grid-template-columns: 1fr;
     }
 }
-
-
