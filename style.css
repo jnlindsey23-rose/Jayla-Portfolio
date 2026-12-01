@@ -1634,4 +1634,66 @@ button, input, textarea {
     border: 0;
 }
 
+/* ADDITIONAL RESOURCES */
+
+#additional-resources {
+    padding: 5rem 0;
+    background: #f4f2ed;
+    color: #242943;
+}
+
+#additional-resources .major {
+    margin-bottom: 2rem;
+}
+
+#additional-resources .major p {
+    max-width: 650px;
+}
+
+.resource-links {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+}
+
+.resource-link {
+    display: block;
+    padding: 2rem;
+    border: 1px solid rgba(36, 41, 67, 0.2);
+    color: #242943;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.resource-link > span {
+    font-size: 0.7rem;
+    letter-spacing: 0.15em;
+    color: #666b83;
+}
+
+.resource-link h3 {
+    margin: 1rem 0;
+    color: #242943;
+}
+
+.resource-link h3 span {
+    color: #536dce;
+}
+
+.resource-link p {
+    margin-bottom: 0;
+    color: #55596b;
+}
+
+.resource-link:hover {
+    border-color: #536dce;
+    transform: translateY(-4px);
+}
+
+@media screen and (max-width: 736px) {
+    .resource-links {
+        grid-template-columns: 1fr;
+    }
+}
+
 
